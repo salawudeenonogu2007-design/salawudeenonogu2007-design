@@ -1,12 +1,16 @@
-## Hi there 👋
+## Hi there 👋 I am Salawudeen Abdulsalam 
 
 <!--
 **salawudeenonogu2007-design/salawudeenonogu2007-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+About me hr 
+i am a student with passion, dedication, commitment, contentment 
+i motivate others with the little ideas that i have 
+And i am currently specialized in the study of cyber security and ethical hacking in solardad institute of information and technology 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
+
+- 🔭 I
+- 🌱 I’m currently learning cyber security and ethical hacking...
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
 - 💬 Ask me about ...
